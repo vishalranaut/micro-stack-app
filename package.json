@@ -1,0 +1,30 @@
+{
+  "name": "microstack-app",
+  "version": "1.0.0",
+  "description": "Production-grade microservices application with micro-frontend architecture",
+  "private": true,
+  "workspaces": [
+    "backend/api-gateway",
+    "backend/services/*",
+    "backend/shared",
+    "frontend/shell",
+    "frontend/shared",
+    "frontend/modules/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=backend/api-gateway\" \"npm run dev --workspace=frontend/shell\"",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=18.0.0 <25.0.0"
+  }
+}

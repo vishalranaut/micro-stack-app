@@ -1,0 +1,29 @@
+{
+  "name": "@microstack/shared",
+  "version": "1.0.0",
+  "description": "Shared frontend utilities and components",
+  "main": "index.ts",
+  "types": "index.ts",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.1",
+    "framer-motion": "^10.16.16"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "scripts": {
+    "lint": "echo 'No source files to lint in shared package'"
+  },
+  "scripts": {
+    "build": "echo 'Shared components - no build needed'"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.48"
+  },
+  "engines": {
+    "node": ">=18.0.0 <25.0.0"
+  }
+}

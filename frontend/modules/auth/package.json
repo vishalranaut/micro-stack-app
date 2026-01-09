@@ -1,0 +1,13 @@
+{
+  "name": "@microstack/auth-module",
+  "version": "1.0.0",
+  "description": "Authentication module",
+  "main": "AuthModule.tsx",
+  "types": "AuthModule.tsx",
+  "scripts": {
+    "build": "echo 'Auth module - no build needed'"
+  },
+  "engines": {
+    "node": ">=18.0.0 <25.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@microstack/profile-module",
+  "version": "1.0.0",
+  "description": "Profile module",
+  "main": "ProfileModule.tsx",
+  "types": "ProfileModule.tsx",
+  "scripts": {
+    "build": "echo 'Profile module - no build needed'"
+  },
+  "engines": {
+    "node": ">=18.0.0 <25.0.0"
+  }
+}

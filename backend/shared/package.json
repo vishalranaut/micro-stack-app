@@ -1,0 +1,13 @@
+{
+  "name": "@microstack/backend-shared",
+  "version": "1.0.0",
+  "description": "Shared backend utilities",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "build": "echo 'Shared utilities - no build needed'"
+  },
+  "engines": {
+    "node": ">=18.0.0 <25.0.0"
+  }
+}
