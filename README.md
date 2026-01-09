@@ -46,7 +46,7 @@ A production-grade microservices application with micro-frontend architecture, b
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/vishalranaut/micro-stack-app.git
 cd microstack-app
 ```
 
