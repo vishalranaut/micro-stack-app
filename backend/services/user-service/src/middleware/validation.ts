@@ -4,10 +4,12 @@
 
 import { Request, Response, NextFunction } from 'express';
 import { ZodSchema, ZodError } from 'zod';
-import { ValidationError } from '../../../shared/utils/errors';
+
+// Use the shared CommonJS build outside the service's TypeScript root.
+const { ValidationError } = require('../../../../shared/utils/errors.js');
 
 export const validate = (schema: ZodSchema) => {
-  return (req: Request, res: Response, next: NextFunction): void => {
+  return (req: Request, _res: Response, next: NextFunction): void => {
     try {
       const parsed = schema.parse({
         body: req.body,
