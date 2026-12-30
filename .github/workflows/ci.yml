@@ -16,6 +16,7 @@ jobs:
   lint-backend:
     name: Lint Backend Services
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -42,6 +43,7 @@ jobs:
   build-backend:
     name: Build Backend Services
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     needs: lint-backend
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -69,6 +71,7 @@ jobs:
   lint-frontend:
     name: Lint Frontend
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -89,6 +92,7 @@ jobs:
   build-frontend:
     name: Build Frontend
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     needs: lint-frontend
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -112,6 +116,7 @@ jobs:
   docker-build:
     name: Build Docker Images
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     needs: [build-backend, build-frontend]
     if: github.event_name == 'push'
     steps:
